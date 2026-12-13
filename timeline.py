@@ -81,7 +81,7 @@ def camera(t):
     X=np.array([cos(Y),-sin(Y),0])
     A=np.cross(X,F)
     out=np.array([[x,y,z,ev],[*F,lens],[*(X*cos(R)-A*sin(R)),0],[*(A*cos(R)+X*sin(R)),t]],'f')
-    if t<27.71:out=c+(out-c)*ss(26.31,27.71,t)
+    if t<27.71:out=(c+(out-c)*ss(26.31,27.71,t)).astype(np.float32)
     return out
 ripples=[(61.6,2.11,-35.67,.112),(69.42,-5.63,-23.44,.177),(88.36,8.62,1.3,.153),(113.74,12.51,20.61,.26),(115.07,12.15,21.5,.172)]
 for i,t in enumerate(walk):
