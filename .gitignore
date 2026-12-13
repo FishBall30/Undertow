@@ -1,0 +1,25 @@
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Large generated render artifacts (keep source code & compact logs/docs in Git)
+frames/
+rush/
+checks/
+proof/
+cache*.npy
+field.wav
+raw.mp4
+Undertow.mp4
+preview.mp4
+*.mp4
+*.wav
+
+# OS / IDE artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
