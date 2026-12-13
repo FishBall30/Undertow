@@ -1,0 +1,15 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-8.4.2, pluggy-1.7.0 -- <CUDA_VENV>\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: <REPO_ROOT>
+plugins: platformdirs-4.13.0
+collecting ... collected 6 items
+
+tests/test_undertow.py::test_scene_geometry_atlas_and_bvh PASSED         [ 16%]
+tests/test_undertow.py::test_all_5400_frames_camera_waves_and_numpy2_float32 PASSED [ 33%]
+tests/test_undertow.py::test_entity_bvh_bounds_across_appearances PASSED [ 50%]
+tests/test_undertow.py::test_cuda_shader_assembly_and_kernels PASSED     [ 66%]
+tests/test_undertow.py::test_nvrtc_resolver_skips_alt_dll PASSED         [ 83%]
+tests/test_undertow.py::test_path_anchoring PASSED                       [100%]
+
+============================== 6 passed in 4.34s ==============================

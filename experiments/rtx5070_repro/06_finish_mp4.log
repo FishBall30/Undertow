@@ -1,0 +1,15 @@
+track duration 180.0 s, scale 15360
+b'avc1'
+(1152, 864)
+samples 5400
+track duration 180.02133333333333 s, scale 48000
+b'mp4a'
+samples 8439
+[('ftyp', 0, 32), ('free', 32, 8), ('mdat', 40, 53799705), ('moov', 53799745, 165555)]
+track duration 180.0 s, scale 15360
+b'avc1'
+(1152, 864)
+samples 5400
+track duration 180.02133333333333 s, scale 48000
+b'mp4a'
+samples 8439

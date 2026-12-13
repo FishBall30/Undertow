@@ -1,0 +1,32 @@
+Encoding 2700 frames (15 fps) + field.wav -> preview.mp4 via C:\Program Files (x86)\WMeiPlayer\ffmpeg.exe
+Encoded successfully: <REPO_ROOT>\preview.mp4
+
+--- STDERR ---
+Guessed Channel Layout for Input Stream #1.0 : stereo
+frame=  174 fps=0.0 q=30.0 size=     512kB time=00:00:08.13 bitrate= 515.7kbits/s speed=16.1x    
+frame=  357 fps=355 q=30.0 size=    1536kB time=00:00:20.33 bitrate= 618.8kbits/s speed=20.2x    
+[image2 @ 0196df80] Thread message queue blocking; consider raising the thread_queue_size option (current value: 1024)
+frame=  554 fps=368 q=30.0 size=    2816kB time=00:00:33.49 bitrate= 688.8kbits/s speed=22.2x    
+frame=  736 fps=367 q=30.0 size=    3584kB time=00:00:45.61 bitrate= 643.7kbits/s speed=22.7x    
+frame=  926 fps=369 q=30.0 size=    4608kB time=00:00:58.26 bitrate= 647.9kbits/s speed=23.2x    
+frame= 1084 fps=360 q=30.0 size=    5376kB time=00:01:08.80 bitrate= 640.1kbits/s speed=22.9x    
+frame= 1159 fps=330 q=30.0 size=    5888kB time=00:01:13.83 bitrate= 653.3kbits/s speed=  21x    
+frame= 1238 fps=309 q=30.0 size=    6144kB time=00:01:19.08 bitrate= 636.4kbits/s speed=19.7x    
+frame= 1318 fps=292 q=30.0 size=    6656kB time=00:01:24.40 bitrate= 646.0kbits/s speed=18.7x    
+frame= 1392 fps=277 q=30.0 size=    7168kB time=00:01:29.33 bitrate= 657.3kbits/s speed=17.8x    
+frame= 1477 fps=267 q=30.0 size=    7424kB time=00:01:35.00 bitrate= 640.2kbits/s speed=17.2x    
+frame= 1566 fps=260 q=30.0 size=    7936kB time=00:01:40.93 bitrate= 644.1kbits/s speed=16.7x    
+frame= 1657 fps=254 q=30.0 size=    8448kB time=00:01:47.02 bitrate= 646.6kbits/s speed=16.4x    
+frame= 1755 fps=249 q=30.0 size=    8960kB time=00:01:53.53 bitrate= 646.5kbits/s speed=16.1x    
+frame= 1833 fps=243 q=30.0 size=    9216kB time=00:01:58.73 bitrate= 635.9kbits/s speed=15.7x    
+frame= 1915 fps=238 q=30.0 size=    9728kB time=00:02:04.20 bitrate= 641.6kbits/s speed=15.4x    
+frame= 1997 fps=234 q=30.0 size=   10240kB time=00:02:09.66 bitrate= 646.9kbits/s speed=15.2x    
+frame= 2076 fps=229 q=30.0 size=   10496kB time=00:02:14.93 bitrate= 637.2kbits/s speed=14.9x    
+frame= 2157 fps=226 q=30.0 size=   11008kB time=00:02:20.33 bitrate= 642.6kbits/s speed=14.7x    
+frame= 2241 fps=223 q=30.0 size=   11520kB time=00:02:25.93 bitrate= 646.7kbits/s speed=14.5x    
+frame= 2313 fps=219 q=30.0 size=   12032kB time=00:02:30.73 bitrate= 653.9kbits/s speed=14.3x    
+frame= 2398 fps=217 q=30.0 size=   12544kB time=00:02:36.40 bitrate= 657.0kbits/s speed=14.1x    
+frame= 2485 fps=215 q=30.0 size=   13312kB time=00:02:42.20 bitrate= 672.3kbits/s speed=  14x    
+frame= 2569 fps=213 q=30.0 size=   13824kB time=00:02:47.80 bitrate= 674.9kbits/s speed=13.9x    
+frame= 2652 fps=211 q=30.0 size=   14336kB time=00:02:53.33 bitrate= 677.5kbits/s speed=13.8x    
+frame= 2700 fps=205 q=-1.0 Lsize=   16041kB time=00:03:00.01 bitrate= 730.0kbits/s speed=13.7x    

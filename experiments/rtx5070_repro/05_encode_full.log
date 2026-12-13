@@ -1,0 +1,123 @@
+Encoding 5400 frames (30 fps) + field.wav -> raw.mp4 via C:\Program Files (x86)\WMeiPlayer\ffmpeg.exe
+Encoded successfully: <REPO_ROOT>\raw.mp4
+
+--- STDERR ---
+Guessed Channel Layout for Input Stream #1.0 : stereo
+frame=   49 fps=0.0 q=0.0 size=       0kB time=00:00:00.00 bitrate=N/A speed=   0x    
+frame=  124 fps=122 q=32.0 size=     512kB time=00:00:02.00 bitrate=2091.8kbits/s speed=1.97x    
+frame=  220 fps=145 q=32.0 size=    1280kB time=00:00:05.22 bitrate=2006.3kbits/s speed=3.43x    
+frame=  313 fps=155 q=32.0 size=    2048kB time=00:00:08.32 bitrate=2016.5kbits/s speed=4.11x    
+frame=  404 fps=160 q=32.0 size=    3072kB time=00:00:11.34 bitrate=2217.4kbits/s speed=4.48x    
+frame=  470 fps=155 q=32.0 size=    3584kB time=00:00:13.54 bitrate=2167.4kbits/s speed=4.46x    
+frame=  514 fps=145 q=32.0 size=    3840kB time=00:00:15.01 bitrate=2094.6kbits/s speed=4.25x    
+frame=  564 fps=140 q=32.0 size=    3840kB time=00:00:16.68 bitrate=1885.6kbits/s speed=4.13x    
+[image2 @ 02dcdf80] Thread message queue blocking; consider raising the thread_queue_size option (current value: 1024)
+frame=  617 fps=136 q=32.0 size=    4352kB time=00:00:18.45 bitrate=1932.0kbits/s speed=4.06x    
+frame=  654 fps=130 q=32.0 size=    4864kB time=00:00:19.66 bitrate=2025.8kbits/s speed= 3.9x    
+frame=  699 fps=126 q=32.0 size=    5120kB time=00:00:21.18 bitrate=1980.0kbits/s speed=3.82x    
+frame=  741 fps=122 q=32.0 size=    5632kB time=00:00:22.59 bitrate=2042.2kbits/s speed=3.73x    
+frame=  790 fps=120 q=32.0 size=    6144kB time=00:00:24.21 bitrate=2078.7kbits/s speed=3.69x    
+frame=  840 fps=119 q=32.0 size=    6656kB time=00:00:25.89 bitrate=2105.4kbits/s speed=3.67x    
+frame=  890 fps=118 q=32.0 size=    6912kB time=00:00:27.56 bitrate=2054.4kbits/s speed=3.64x    
+frame=  942 fps=117 q=32.0 size=    7424kB time=00:00:29.29 bitrate=2076.4kbits/s speed=3.63x    
+frame=  992 fps=116 q=32.0 size=    7936kB time=00:00:30.95 bitrate=2100.2kbits/s speed=3.61x    
+frame= 1036 fps=114 q=32.0 size=    8192kB time=00:00:32.42 bitrate=2069.6kbits/s speed=3.57x    
+frame= 1086 fps=113 q=32.0 size=    8704kB time=00:00:34.09 bitrate=2091.6kbits/s speed=3.56x    
+frame= 1145 fps=113 q=32.0 size=    8960kB time=00:00:36.05 bitrate=2035.9kbits/s speed=3.57x    
+frame= 1189 fps=112 q=32.0 size=    9472kB time=00:00:37.52 bitrate=2067.8kbits/s speed=3.54x    
+frame= 1234 fps=111 q=32.0 size=    9728kB time=00:00:39.01 bitrate=2042.4kbits/s speed=3.51x    
+frame= 1286 fps=111 q=32.0 size=    9984kB time=00:00:40.74 bitrate=2007.3kbits/s speed=3.51x    
+frame= 1342 fps=111 q=32.0 size=   10240kB time=00:00:42.62 bitrate=1968.1kbits/s speed=3.52x    
+frame= 1400 fps=111 q=32.0 size=   11264kB time=00:00:44.54 bitrate=2071.5kbits/s speed=3.53x    
+frame= 1447 fps=110 q=32.0 size=   12032kB time=00:00:46.12 bitrate=2137.1kbits/s speed=3.51x    
+frame= 1505 fps=110 q=32.0 size=   12288kB time=00:00:48.04 bitrate=2095.3kbits/s speed=3.52x    
+frame= 1552 fps=110 q=32.0 size=   12800kB time=00:00:49.62 bitrate=2113.2kbits/s speed=3.51x    
+frame= 1603 fps=109 q=32.0 size=   13056kB time=00:00:51.32 bitrate=2083.8kbits/s speed=3.51x    
+frame= 1647 fps=109 q=32.0 size=   13312kB time=00:00:52.77 bitrate=2066.2kbits/s speed=3.49x    
+frame= 1690 fps=108 q=32.0 size=   13824kB time=00:00:54.22 bitrate=2088.3kbits/s speed=3.47x    
+frame= 1739 fps=108 q=32.0 size=   14080kB time=00:00:55.85 bitrate=2065.2kbits/s speed=3.46x    
+frame= 1789 fps=107 q=32.0 size=   14592kB time=00:00:57.50 bitrate=2078.9kbits/s speed=3.45x    
+frame= 1837 fps=107 q=32.0 size=   15104kB time=00:00:59.11 bitrate=2093.1kbits/s speed=3.45x    
+frame= 1880 fps=106 q=32.0 size=   15360kB time=00:01:00.54 bitrate=2078.3kbits/s speed=3.43x    
+frame= 1924 fps=106 q=32.0 size=   15872kB time=00:01:02.01 bitrate=2096.6kbits/s speed=3.41x    
+frame= 1967 fps=105 q=32.0 size=   16384kB time=00:01:03.44 bitrate=2115.5kbits/s speed= 3.4x    
+frame= 2013 fps=105 q=32.0 size=   16640kB time=00:01:05.00 bitrate=2097.1kbits/s speed=3.39x    
+frame= 2056 fps=105 q=32.0 size=   16896kB time=00:01:06.41 bitrate=2084.2kbits/s speed=3.38x    
+frame= 2103 fps=104 q=32.0 size=   17152kB time=00:01:07.98 bitrate=2066.6kbits/s speed=3.37x    
+frame= 2149 fps=104 q=32.0 size=   17664kB time=00:01:09.52 bitrate=2081.3kbits/s speed=3.36x    
+frame= 2195 fps=104 q=32.0 size=   17920kB time=00:01:11.06 bitrate=2065.8kbits/s speed=3.36x    
+frame= 2240 fps=103 q=32.0 size=   18432kB time=00:01:12.55 bitrate=2081.1kbits/s speed=3.35x    
+frame= 2284 fps=103 q=32.0 size=   18688kB time=00:01:14.02 bitrate=2068.1kbits/s speed=3.34x    
+frame= 2327 fps=103 q=32.0 size=   18944kB time=00:01:15.45 bitrate=2056.7kbits/s speed=3.33x    
+frame= 2369 fps=102 q=32.0 size=   19200kB time=00:01:16.84 bitrate=2046.9kbits/s speed=3.31x    
+frame= 2412 fps=102 q=32.0 size=   19456kB time=00:01:18.29 bitrate=2035.7kbits/s speed= 3.3x    
+frame= 2453 fps=101 q=32.0 size=   19712kB time=00:01:19.65 bitrate=2027.2kbits/s speed=3.29x    
+frame= 2498 fps=101 q=32.0 size=   19968kB time=00:01:21.15 bitrate=2015.7kbits/s speed=3.28x    
+frame= 2544 fps=101 q=32.0 size=   20224kB time=00:01:22.68 bitrate=2003.6kbits/s speed=3.28x    
+frame= 2590 fps=101 q=32.0 size=   20736kB time=00:01:24.22 bitrate=2016.9kbits/s speed=3.27x    
+frame= 2635 fps=100 q=32.0 size=   20992kB time=00:01:25.71 bitrate=2006.2kbits/s speed=3.27x    
+frame= 2676 fps=100 q=32.0 size=   21248kB time=00:01:27.08 bitrate=1998.8kbits/s speed=3.26x    
+frame= 2721 fps=100 q=32.0 size=   21760kB time=00:01:28.57 bitrate=2012.5kbits/s speed=3.25x    
+frame= 2773 fps=100 q=32.0 size=   22016kB time=00:01:30.32 bitrate=1996.7kbits/s speed=3.26x    
+frame= 2818 fps=100 q=32.0 size=   22272kB time=00:01:31.81 bitrate=1987.1kbits/s speed=3.25x    
+frame= 2866 fps=100 q=32.0 size=   22528kB time=00:01:33.41 bitrate=1975.5kbits/s speed=3.25x    
+frame= 2912 fps= 99 q=32.0 size=   23040kB time=00:01:34.95 bitrate=1987.7kbits/s speed=3.24x    
+frame= 2953 fps= 99 q=32.0 size=   23296kB time=00:01:36.32 bitrate=1981.3kbits/s speed=3.23x    
+frame= 2997 fps= 99 q=32.0 size=   23552kB time=00:01:37.79 bitrate=1972.9kbits/s speed=3.23x    
+frame= 3047 fps= 99 q=32.0 size=   24064kB time=00:01:39.45 bitrate=1982.1kbits/s speed=3.23x    
+frame= 3092 fps= 99 q=32.0 size=   24320kB time=00:01:40.94 bitrate=1973.6kbits/s speed=3.23x    
+frame= 3145 fps= 99 q=32.0 size=   24832kB time=00:01:42.72 bitrate=1980.4kbits/s speed=3.23x    
+frame= 3198 fps= 99 q=32.0 size=   25344kB time=00:01:44.49 bitrate=1987.0kbits/s speed=3.23x    
+frame= 3242 fps= 99 q=32.0 size=   25600kB time=00:01:45.96 bitrate=1979.1kbits/s speed=3.23x    
+frame= 3296 fps= 99 q=32.0 size=   26112kB time=00:01:47.75 bitrate=1985.2kbits/s speed=3.23x    
+frame= 3336 fps= 98 q=32.0 size=   26368kB time=00:01:49.07 bitrate=1980.3kbits/s speed=3.22x    
+frame= 3381 fps= 98 q=32.0 size=   26880kB time=00:01:50.59 bitrate=1991.1kbits/s speed=3.22x    
+frame= 3428 fps= 98 q=32.0 size=   27136kB time=00:01:52.14 bitrate=1982.2kbits/s speed=3.21x    
+frame= 3472 fps= 98 q=29.0 size=   27392kB time=00:01:53.60 bitrate=1975.3kbits/s speed=3.21x    
+frame= 3519 fps= 98 q=32.0 size=   27904kB time=00:01:55.17 bitrate=1984.7kbits/s speed=3.21x    
+frame= 3567 fps= 98 q=32.0 size=   28160kB time=00:01:56.76 bitrate=1975.6kbits/s speed=3.21x    
+frame= 3616 fps= 98 q=32.0 size=   28416kB time=00:01:58.42 bitrate=1965.7kbits/s speed=3.21x    
+frame= 3665 fps= 98 q=32.0 size=   28672kB time=00:02:00.04 bitrate=1956.6kbits/s speed=3.21x    
+frame= 3713 fps= 98 q=32.0 size=   29184kB time=00:02:01.64 bitrate=1965.4kbits/s speed=3.21x    
+frame= 3751 fps= 98 q=32.0 size=   29696kB time=00:02:02.92 bitrate=1979.0kbits/s speed= 3.2x    
+frame= 3804 fps= 98 q=32.0 size=   29952kB time=00:02:04.69 bitrate=1967.8kbits/s speed= 3.2x    
+frame= 3836 fps= 97 q=32.0 size=   30464kB time=00:02:05.76 bitrate=1984.4kbits/s speed=3.19x    
+frame= 3876 fps= 97 q=32.0 size=   30720kB time=00:02:07.08 bitrate=1980.3kbits/s speed=3.18x    
+frame= 3917 fps= 97 q=32.0 size=   30976kB time=00:02:08.44 bitrate=1975.6kbits/s speed=3.18x    
+frame= 3957 fps= 97 q=32.0 size=   31232kB time=00:02:09.79 bitrate=1971.3kbits/s speed=3.17x    
+frame= 3998 fps= 96 q=32.0 size=   31744kB time=00:02:11.15 bitrate=1982.7kbits/s speed=3.16x    
+frame= 4040 fps= 96 q=32.0 size=   32000kB time=00:02:12.54 bitrate=1977.8kbits/s speed=3.16x    
+frame= 4080 fps= 96 q=32.0 size=   32256kB time=00:02:13.88 bitrate=1973.6kbits/s speed=3.15x    
+frame= 4127 fps= 96 q=32.0 size=   32768kB time=00:02:15.44 bitrate=1981.9kbits/s speed=3.15x    
+frame= 4162 fps= 96 q=32.0 size=   33024kB time=00:02:16.60 bitrate=1980.5kbits/s speed=3.14x    
+frame= 4196 fps= 95 q=32.0 size=   33280kB time=00:02:17.74 bitrate=1979.2kbits/s speed=3.13x    
+frame= 4236 fps= 95 q=32.0 size=   33536kB time=00:02:19.09 bitrate=1975.1kbits/s speed=3.12x    
+frame= 4276 fps= 95 q=32.0 size=   33792kB time=00:02:20.40 bitrate=1971.7kbits/s speed=3.12x    
+frame= 4322 fps= 95 q=32.0 size=   34304kB time=00:02:21.95 bitrate=1979.7kbits/s speed=3.12x    
+frame= 4360 fps= 95 q=32.0 size=   34816kB time=00:02:23.21 bitrate=1991.6kbits/s speed=3.11x    
+frame= 4406 fps= 95 q=32.0 size=   35328kB time=00:02:24.74 bitrate=1999.4kbits/s speed=3.11x    
+frame= 4442 fps= 94 q=32.0 size=   35584kB time=00:02:25.94 bitrate=1997.4kbits/s speed= 3.1x    
+frame= 4481 fps= 94 q=32.0 size=   35840kB time=00:02:27.24 bitrate=1994.0kbits/s speed=3.09x    
+frame= 4521 fps= 94 q=32.0 size=   36096kB time=00:02:28.58 bitrate=1990.1kbits/s speed=3.09x    
+frame= 4568 fps= 94 q=32.0 size=   37120kB time=00:02:30.14 bitrate=2025.3kbits/s speed=3.09x    
+frame= 4608 fps= 94 q=32.0 size=   37376kB time=00:02:31.48 bitrate=2021.2kbits/s speed=3.08x    
+frame= 4645 fps= 94 q=32.0 size=   37632kB time=00:02:32.72 bitrate=2018.5kbits/s speed=3.08x    
+frame= 4692 fps= 93 q=32.0 size=   38144kB time=00:02:34.28 bitrate=2025.3kbits/s speed=3.07x    
+frame= 4726 fps= 93 q=32.0 size=   38656kB time=00:02:35.41 bitrate=2037.6kbits/s speed=3.07x    
+frame= 4765 fps= 93 q=29.0 size=   38912kB time=00:02:36.71 bitrate=2034.1kbits/s speed=3.06x    
+frame= 4806 fps= 93 q=32.0 size=   39424kB time=00:02:38.08 bitrate=2043.0kbits/s speed=3.06x    
+frame= 4849 fps= 93 q=32.0 size=   39936kB time=00:02:39.50 bitrate=2051.0kbits/s speed=3.05x    
+frame= 4887 fps= 93 q=32.0 size=   40448kB time=00:02:40.78 bitrate=2060.8kbits/s speed=3.05x    
+frame= 4926 fps= 93 q=32.0 size=   40960kB time=00:02:42.06 bitrate=2070.4kbits/s speed=3.04x    
+frame= 4964 fps= 92 q=32.0 size=   41216kB time=00:02:43.34 bitrate=2067.0kbits/s speed=3.04x    
+frame= 5003 fps= 92 q=32.0 size=   41728kB time=00:02:44.65 bitrate=2076.1kbits/s speed=3.04x    
+frame= 5053 fps= 92 q=32.0 size=   42240kB time=00:02:46.31 bitrate=2080.6kbits/s speed=3.04x    
+frame= 5089 fps= 92 q=32.0 size=   43008kB time=00:02:47.50 bitrate=2103.3kbits/s speed=3.03x    
+frame= 5128 fps= 92 q=32.0 size=   43264kB time=00:02:48.81 bitrate=2099.5kbits/s speed=3.03x    
+frame= 5167 fps= 92 q=32.0 size=   43776kB time=00:02:50.11 bitrate=2108.1kbits/s speed=3.02x    
+frame= 5206 fps= 92 q=32.0 size=   44288kB time=00:02:51.41 bitrate=2116.6kbits/s speed=3.02x    
+frame= 5255 fps= 92 q=32.0 size=   44800kB time=00:02:53.05 bitrate=2120.7kbits/s speed=3.02x    
+frame= 5292 fps= 92 q=32.0 size=   45568kB time=00:02:54.29 bitrate=2141.8kbits/s speed=3.01x    
+frame= 5335 fps= 91 q=32.0 size=   46848kB time=00:02:55.72 bitrate=2184.0kbits/s speed=3.01x    
+frame= 5385 fps= 92 q=32.0 size=   47872kB time=00:02:57.40 bitrate=2210.5kbits/s speed=3.02x    
+frame= 5400 fps= 91 q=-1.0 Lsize=   52700kB time=00:03:00.01 bitrate=2398.3kbits/s speed=3.02x    

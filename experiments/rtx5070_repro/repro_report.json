@@ -1,0 +1,145 @@
+{
+  "mode": "full",
+  "timestamp_utc": "20261213T034714Z",
+  "environment": {
+    "os": "Windows 11 (AMD64)",
+    "python": "3.12.10",
+    "numpy": "2.5.2",
+    "scipy": "1.18.1",
+    "pillow": "12.3.0",
+    "gpu": {
+      "available": true,
+      "name": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+      "driver_version": "591.86",
+      "vram_total": "12227 MiB"
+    },
+    "nvrtc": {
+      "lib": "nvrtc64_130_0.dll",
+      "builtins": "nvrtc-builtins64_130.dll"
+    },
+    "ffmpeg": "ffmpeg version 4.1 Copyright (c) 2000-2018 the FFmpeg developers"
+  },
+  "steps": [
+    {
+      "name": "01_pytest",
+      "exit_code": 0,
+      "duration_sec": 5.129
+    },
+    {
+      "name": "02_sound",
+      "exit_code": 0,
+      "duration_sec": 51.614
+    },
+    {
+      "name": "03_render_part1_0_3599",
+      "exit_code": 0,
+      "duration_sec": 51.632
+    },
+    {
+      "name": "04_render_part2_3600_5399",
+      "exit_code": 0,
+      "duration_sec": 121.435
+    },
+    {
+      "name": "05_encode_full",
+      "exit_code": 0,
+      "duration_sec": 60.224
+    },
+    {
+      "name": "06_finish_mp4",
+      "exit_code": 0,
+      "duration_sec": 0.309
+    },
+    {
+      "name": "07_review",
+      "exit_code": 0,
+      "duration_sec": 2.79
+    },
+    {
+      "name": "08_proxy",
+      "exit_code": 0,
+      "duration_sec": 29.726
+    },
+    {
+      "name": "09_encode_preview",
+      "exit_code": 0,
+      "duration_sec": 13.646
+    }
+  ],
+  "artifacts": {
+    "field_wav": {
+      "size_bytes": 34560044,
+      "expected_bytes": 34560044
+    },
+    "frames_count": 5400,
+    "undertow_mp4": {
+      "size_bytes": 53965300,
+      "duration_sec": 180.022,
+      "bit_rate": 2398164,
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 1152,
+          "height": 864,
+          "avg_frame_rate": "30/1",
+          "nb_frames": "5400",
+          "sample_rate": null,
+          "channels": null,
+          "duration": "180.000000",
+          "bit_rate": "2167943"
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "avg_frame_rate": "0/0",
+          "nb_frames": "8439",
+          "sample_rate": "48000",
+          "channels": 2,
+          "duration": "180.000000",
+          "bit_rate": "223127"
+        }
+      ]
+    },
+    "proof_frames_count": 33,
+    "review_audio": {
+      "samples": 8640512,
+      "rms": 0.08865310251712799,
+      "peak": 0.7532981038093567
+    },
+    "preview_mp4": {
+      "size_bytes": 16426302,
+      "duration_sec": 180.022,
+      "bit_rate": 729968,
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 640,
+          "height": 480,
+          "avg_frame_rate": "15/1",
+          "nb_frames": "2700",
+          "sample_rate": null,
+          "channels": null,
+          "duration": "180.000000",
+          "bit_rate": "566622"
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "width": null,
+          "height": null,
+          "avg_frame_rate": "0/0",
+          "nb_frames": "8439",
+          "sample_rate": "48000",
+          "channels": 2,
+          "duration": "180.000000",
+          "bit_rate": "159457"
+        }
+      ]
+    }
+  },
+  "total_duration_sec": 336.505
+}
