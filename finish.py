@@ -64,4 +64,9 @@ def finish(src,dst):
     check(a)
     Path(dst).write_bytes(a)
 if __name__=='__main__':
-    finish('raw.mp4','Undertow.mp4')
+    root=Path(__file__).resolve().parent
+    src=Path(sys.argv[1]) if len(sys.argv)>1 else root/'raw.mp4'
+    dst=Path(sys.argv[2]) if len(sys.argv)>2 else root/'Undertow.mp4'
+    if not src.is_absolute(): src=root/src
+    if not dst.is_absolute(): dst=root/dst
+    finish(src,dst)

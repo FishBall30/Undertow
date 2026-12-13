@@ -1,5 +1,7 @@
 """Magnetic field recording. All synthesis is in the time domain except room convolution."""
+from pathlib import Path
 import numpy as np
+ROOT=Path(__file__).resolve().parent
 from scipy.io.wavfile import write
 from scipy import signal as sig
 from scipy.ndimage import uniform_filter1d
@@ -182,5 +184,5 @@ mix[-f:]*=ramp(T[-f:],154.8,151.01)[:,None]
 mix[-f:]+=o.mix*ramp(T[-f:],151.03,152.57)[:,None]
 print("peak",np.max(np.abs(mix)), "rms",np.sqrt((mix**2).mean()),flush=True)
 print("dB by second",np.round(10*np.log10(1e-14+(mix.reshape(180,-1)**2).mean(axis=1)),1))
-write('field.wav',R,np.int16(32767*np.clip(mix,-1,1)))
+write(str(ROOT/'field.wav'),R,np.int16(32767*np.clip(mix,-1,1)))
 

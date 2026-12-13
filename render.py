@@ -4,6 +4,7 @@ import numpy as np
 from PIL import Image
 import setbuild as sb
 from compute import Array,build,sync
+ROOT=Path(__file__).resolve().parent
 start=time.time()
 def log(*s):print('%.2fs'%(time.time()-start),*s,flush=True)
 def setup(run,quality,bath=0):
@@ -15,8 +16,8 @@ def setup(run,quality,bath=0):
     bvh=sb.tree(objects,tags)
     data=[Array(x) for x in (bvh,faces,near,tiles)]
     o,f,l,t=data
-    name='cache'+hashlib.md5(bvh.tobytes()+near.tobytes()+faces.tobytes()+Path('negative.cu').read_bytes().split(b'// SURFACES')[0]).hexdigest()[:13]+'.npy'
-    if Path(name).exists():
+    name=ROOT/('cache'+hashlib.md5(bvh.tobytes()+near.tobytes()+faces.tobytes()+(ROOT/'negative.cu').read_bytes().split(b'// SURFACES')[0]).hexdigest()[:13]+'.npy')
+    if name.exists():
         tex=Array(np.load(name))
     else:
         ids=np.zeros(count,np.int32)
@@ -43,10 +44,10 @@ def setup(run,quality,bath=0):
         tex=c
         x=tex.get(np.empty((count,4),'f'))
         np.save(name,x)
-        log('map',name,np.percentile(x[:,1],[1,10,50,90,99,100]))
+        log('map',name.name,np.percentile(x[:,1],[1,10,50,90,99,100]))
     return data+[tex]
 if __name__=='__main__':
-    run=build("negative.cu")
+    run=build(ROOT/"negative.cu")
     log('GPU ready')
     if '--bath' in sys.argv:
         data=setup(run,True,1);sys.exit(0)
@@ -76,7 +77,8 @@ if __name__=='__main__':
     glows=[Array(N*16//n**2) for n in (4,16,32)]
     buf=Array(N);previous=Array(N*16);color=Array(N*16)
     folder=Path(opts.out)
-    folder.mkdir(exist_ok=True)
+    if not folder.is_absolute(): folder=ROOT/folder
+    folder.mkdir(parents=True,exist_ok=True)
     def writefile(im,path):
         Image.fromarray(im).save(path,compress_level=1)
     pool=concurrent.futures.ThreadPoolExecutor(4)
