@@ -1,0 +1,79 @@
+name: Undertow CI & Online Pipeline Reproduction
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  verify-and-reproduce:
+    name: Pytest + Online Audio/Mux/Atom Reproduction (Ubuntu CPU)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python dependencies and FFmpeg
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt pytest
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          ffmpeg -version | head -n 2
+
+      - name: Run full online verification & CPU pipeline reproduction
+        run: |
+          python scripts/run_repro.py --mode ci --out-dir ci_artifacts --clean-temp
+
+      - name: Publish reproduction summary to GitHub Actions Summary
+        run: |
+          python - << 'EOF'
+          import json, os
+          from pathlib import Path
+          r = json.loads(Path("ci_artifacts/repro_report.json").read_text(encoding="utf-8"))
+          lines = [
+              "## Undertow Online CI Reproduction Report",
+              "",
+              f"- **Timestamp (UTC)**: `{r['timestamp_utc']}`",
+              f"- **Environment**: `{r['environment']['os']}`, Python `{r['environment']['python']}`, NumPy `{r['environment']['numpy']}`, SciPy `{r['environment']['scipy']}`, Pillow `{r['environment']['pillow']}`",
+              f"- **FFmpeg**: `{r['environment']['ffmpeg']}`",
+              f"- **Total Duration**: `{r['total_duration_sec']}s`",
+              "",
+              "### Stage Timings",
+              "| Stage | Exit | Duration (s) |",
+              "| --- | --- | --- |",
+          ]
+          for s in r["steps"]:
+              lines.append(f"| `{s['name']}` | `{s['exit_code']}` | `{s['duration_sec']}` |")
+          u = r["artifacts"]["undertow_mp4"]
+          p = r["artifacts"]["preview_mp4"]
+          a = r["artifacts"].get("review_audio", {})
+          lines += [
+              "",
+              "### Verified Artifacts",
+              f"- `field.wav`: `{r['artifacts']['field_wav']['size_bytes']}` bytes (exact 180.000s @ 48 kHz stereo)",
+              f"- `Undertow.mp4`: `{u['size_bytes']}` bytes, duration `{u.get('duration_sec')}s`, `proof/` extracted `{r['artifacts']['proof_frames_count']}` frames",
+              f"- `preview.mp4`: `{p['size_bytes']}` bytes, duration `{p.get('duration_sec')}s`",
+              f"- Decoded audio audit: samples=`{a.get('samples')}`, RMS=`{a.get('rms')}`, Peak=`{a.get('peak')}`",
+              "",
+              "> **Note**: Standard GitHub-hosted runners do not include an NVIDIA GPU, so CUDA raytracing (`render.py`, requires `compute_75`+) is verified via full GPU runs on RTX 5070 (see `experiments/` and Release `v1.0.0`) or via the included Google Colab T4 notebook (`notebooks/Undertow_Colab_Repro.ipynb`).",
+          ]
+          summary = Path(os.environ["GITHUB_STEP_SUMMARY"])
+          summary.write_text("\n".join(lines) + "\n", encoding="utf-8")
+          EOF
+
+      - name: Upload CI logs and verification report
+        uses: actions/upload-artifact@v4
+        with:
+          name: undertow-ci-repro-logs
+          path: ci_artifacts/
+          retention-days: 30
